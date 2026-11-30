@@ -31,7 +31,7 @@ source = {
             "developerName": owner,
             "subtitle": "Your streaming site, Netflix-style.",
             "localizedDescription": description,
-            "iconURL": f"https://raw.githubusercontent.com/{repo}/main/icon-512.png",
+            "iconURL": f"https://raw.githubusercontent.com/{repo}/main/ios/Flix/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
             "tintColor": "#e5484d",
             # Older AltStore versions read these top-level fields.
             "version": version,

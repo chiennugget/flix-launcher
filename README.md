@@ -63,7 +63,7 @@ SideStore installs Flix and keeps it signed with your Apple ID. You only need th
    https://github.com/chiennugget/flix-launcher/releases/latest/download/apps.json
    ```
 
-2. Open the **Flix** source → **Get**. Flix appears on your home screen with the red play icon.
+2. Open the **Flix** source → **Get**. Flix appears on your home screen with the clapperboard icon.
 
 *If adding the source fails:* in Safari, open the [newest release](https://github.com/chiennugget/flix-launcher/releases/latest) and download **Flix.ipa**. Then in SideStore go to **My Apps** → **+** and pick the file from Downloads.
 
